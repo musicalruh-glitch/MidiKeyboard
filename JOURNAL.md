@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 1 | 13.12h | 6 |
+| Week 3 | Tier 1 | 13.46h | 6 |
 
 ## Contents
 
@@ -19,7 +19,7 @@
 3. [2026-10-25: An hour of pure struggling on my MIDI keyboard in the footprint editor of KiCad because I don't know how to make the pads look like a L shape so I can make a piano shape T-T](#2026-10-25-an-hour-of-pure-struggling-on-my-midi-keyboard-in)
 4. [2026-10-25: Whew that was so tiring T-T](#2026-10-25-whew-that-was-so-tiring-t-t)
 5. [2026-10-25: i just took a nap, but i'm finally done with my MIDI keyboard!!](#2026-10-25-i-just-took-a-nap-but-im-finally-done-with-my-mid)
-6. [2026-11-28: I fixed some errors in my schematic by running DRC to learn that some footprints weren't correctly assigned and I had to attach a PWR_FLAG to the +3V3, 5V, and GND. From there I updated the PCB from s](#2026-11-28-i-fixed-some-errors-in-my-schematic-by-running-dr)
+6. [2026-11-28: I fixed some errors in my schematic by running DRC to learn that some footprints weren't correctly assigned and I had to attach a PWR_FLAG to the +3V3, 5V, and GND. I forgot to record for 20 mins so u](#2026-11-28-i-fixed-some-errors-in-my-schematic-by-running-dr)
 
 ## Design
 
@@ -93,11 +93,11 @@ theres like 10 minutes left on the submit so thats that haha i think ill just tu
 
 [Timelapse](https://lookout.hackclub.com/api/media/5c870549-8c68-4848-bd9f-51ceb3a6685d/video.mp4)
 
-### 2026-11-28: I fixed some errors in my schematic by running DRC to learn that some footprints weren't correctly assigned and I had to attach a PWR_FLAG to the +3V3, 5V, and GND. From there I updated the PCB from s
+### 2026-11-28: I fixed some errors in my schematic by running DRC to learn that some footprints weren't correctly assigned and I had to attach a PWR_FLAG to the +3V3, 5V, and GND. I forgot to record for 20 mins so u
 
-**2.53h**
+**2.87h**
 
-I fixed some errors in my schematic by running DRC to learn that some footprints weren't correctly assigned and I had to attach a PWR_FLAG to the +3V3, 5V, and GND. From there I updated the PCB from schematic. I removed all the parts from the outline and the route line thingos so I could delete them all in one go (so much easier than manually deleting each and every line :DDD).  
+I fixed some errors in my schematic by running DRC to learn that some footprints weren't correctly assigned and I had to attach a PWR_FLAG to the +3V3, 5V, and GND. I forgot to record for 20 mins so uhh that's that. From there I updated the PCB from schematic. I removed all the parts from the outline and the route line thingos so I could delete them all in one go (so much easier than manually deleting each and every line :DDD).  
 
 I then reformatted my PCB so it looked 10 times better, and I put the LEDs on the back of the switches, as they should be by flipping them so they're on the back of the PCB now. That's something new I learned by searching it up online lol. I rerouted the board though routing around those three LEDs is always such a pain in the ahh I had to keep using that V tool thingy that makes the routing travel between F.cu and B.cu. 
 
