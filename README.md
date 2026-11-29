@@ -1,14 +1,11 @@
-### **MIDI Keyboard**
+### ***MIDI Keyboard***
 
 This is my MIDI Keyboard, as per the guide from Halflife! I gave myself a challenge, for each Hack Club hardware design I make, I'll try to incorporate the Undertale hearts somehow on my projects! (Maybe only for Halflife actually..)
 I ran into huge problems routing for this project, but I really learned a lot more than I thought I would from it. Hopefully things work out. Basically what it is is a piano! With some different features utilizing the different parts for this design. I tried to make the touch pads look like a piano but I couldn't get it perfect so I just gave up and went with a really simple layout of 7 rectangular touchpads. But hey, they have undertale soul silkscreens above them!
 
-
-Some pictures of my work:
+---
 <img width="1919" height="1023" alt="Screenshot 2026-10-27 004212" src="https://github.com/user-attachments/assets/3cd9a0cb-3fc4-47af-88f0-c4e21dd9eea7" />
-<img width="934" height="709" alt="Screenshot 2026-10-27 004123" src="https://github.com/user-attachments/assets/b1895616-1f2e-46e8-8e16-efcc15f6809e" />
-
-
+---
 
 ### **Here's what each part does!**
 
@@ -49,4 +46,9 @@ Some pictures of my work:
 * **Total Tax & Shipping for the whole order:** $18.62
 
 ****Total For the whole order:**** $33
+
+---
+<img width="1919" height="1029" alt="Screenshot 2026-11-28 233025" src="https://github.com/user-attachments/assets/93b3bcfd-55d1-46bb-960d-7d4faa7370c0" />
+---
+
 
