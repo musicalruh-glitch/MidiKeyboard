@@ -27,4 +27,19 @@ Some pictures of my work:
 
 ### **MIDI Keyboard Project Bill of Materials (BOM)**
 
+| Part / Description | Qty | Unit Price | Total Price | Vendor | Link |
+| --- | --- | --- | --- | --- | --- |
+|**Custom MIDI Keypad PCB** (Microcontroller) | 1 | $4.10 | $4.10 | JLCPCB | https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010
+| **Waveshare ESP32 - S3 Zero** | 1 | $0.00 | $0.00 | Amazon | https://www.amazon.com/Waveshare-Development-ESP32-S3FH4R2-Multi-Function-3PCS/dp/B0CR2RH7PS/ref=sr_1_1?crid=3LI6FFEUW4YWQ&dib=eyJ2IjoiMSJ9.q0cyLMNeRW4FjU0KP3-Z6YVmvmC88jftc5k0JyOYcJdOqHGADN5KCTpQq3BmI8vQbn9cCZAPx0ErXP0dWvxO_0aS_ipNLK3whrAMckd8HD3G8_V7-9AlruT-uoLFz5WP2WgsNiOFWNIiOPTDNEGm67eVtyqyVa94YLe_Gap_7ocT2tdfXJjIEen1qT2GMRfs2befgYzoY3j4yaHNAJdS1k-ynaOVQryUXYh0WLuwUGM.YCUDIAuvLyQShv_RYxlyO5v4-eigjE8rqvoigKsDDwU&dib_tag=se&keywords=waveshare+esp32+s-3+zero&qid=1795916294&sprefix=waveshare+esp32+s-3+zero%2Caps%2C197&sr=8-1
+| **Bourns PTA1543 Slide Potentiometer** | 1 | $1.58 | $1.58 | DigiKey | https://www.digikey.com/en/products/detail/bourns-inc/PTA1543-2015CPB103/3781165
+| **SK6812MINI -E Reverse Mount RGB LEDS** | 1 | $2.55 | $2.55 | Aliexpress | https://www.aliexpress.us/item/3256805007401420.html?spm=a2g0o.cart.0.0.3cad38davFLPkm&mp=1&pdp_npi=6%40dis%21USD%21USD+2.55%21USD+2.11%21%21USD+2.11%21%21%21%40210311c217959058092891523e107e%2112000032072424633%21ct%21US%218467023535%21%211%210%21&_gl=1*138pgt7*_gcl_aw*R0NMLjE3OTU5MDQxNjcuQ2p3S0NBandvdHpXQmhCRkVpd0ExSmhQb1BGaWZxZ1FZVk1acjRxdVgyNlRHbDNEZkJ4RkxPbzZ1YnhYd0U0SlU5RUUyM1dmZkNIZUpSb0NJYXNRQXZEX0J3RQ..*_gcl_dc*R0NMLjE3OTU5MDQxNjcuQ2p3S0NBandvdHpXQmhCRkVpd0ExSmhQb1BGaWZxZ1FZVk1acjRxdVgyNlRHbDNEZkJ4RkxPbzZ1YnhYd0U0SlU5RUUyM1dmZkNIZUpSb0NJYXNRQXZEX0J3RQ..*_gcl_au*OTkxNzg4ODEzLjE3OTMzNDcyMjc.*_ga*MjE0MTc1MTQwMDA3MzA5OC4xNzkyNTUwOTMwNTUw*_ga_VED1YSGNC7*czE3OTU5MDQxMzYkbzE5JGcxJHQxNzk1OTA1ODA1JGo1NyRsMCRoMA..&gatewayAdapt=glo2usa
+| **EC11 Rotary Encoder** | 1 | $1.52 | $1.52 | Aliexpress | https://www.aliexpress.us/item/3256807457768762.html?spm=a2g0o.cart.0.0.3cad38davFLPkm&mp=1&pdp_npi=6%40dis%21USD%21USD+1.52%21USD+1.31%21%21USD+1.31%21%21%21%40210311c217959058092891523e107e%2112000041630839409%21ct%21US%218467023535%21%211%210%21&_gl=1*9a7dzl*_gcl_aw*R0NMLjE3OTU5MDQxNjcuQ2p3S0NBandvdHpXQmhCRkVpd0ExSmhQb1BGaWZxZ1FZVk1acjRxdVgyNlRHbDNEZkJ4RkxPbzZ1YnhYd0U0SlU5RUUyM1dmZkNIZUpSb0NJYXNRQXZEX0J3RQ..*_gcl_dc*R0NMLjE3OTU5MDQxNjcuQ2p3S0NBandvdHpXQmhCRkVpd0ExSmhQb1BGaWZxZ1FZVk1acjRxdVgyNlRHbDNEZkJ4RkxPbzZ1YnhYd0U0SlU5RUUyM1dmZkNIZUpSb0NJYXNRQXZEX0J3RQ..*_gcl_au*OTkxNzg4ODEzLjE3OTMzNDcyMjc.*_ga*MjE0MTc1MTQwMDA3MzA5OC4xNzkyNTUwOTMwNTUw*_ga_VED1YSGNC7*czE3OTU5MTY2NTEkbzIwJGcxJHQxNzk1OTE2ODI3JGo1MyRsMCRoMA..&gatewayAdapt=glo2usa
+| **Kalih Choc V1 Switches** | 1 | $4.72 | $4.72 | AliExpress | https://www.aliexpress.us/item/3256813268220702.html?spm=a2g0o.cart.0.0.3cad38davFLPkm&mp=1&pdp_npi=6%40dis%21USD%21USD+4.72%21USD+3.99%21%21USD+3.91%21%21%21%40210311c217959058092891523e107e%2112000061224088075%21ct%21US%218467023535%21%211%210%21&_gl=1*1pibhum*_gcl_aw*R0NMLjE3OTU5MDQxNjcuQ2p3S0NBandvdHpXQmhCRkVpd0ExSmhQb1BGaWZxZ1FZVk1acjRxdVgyNlRHbDNEZkJ4RkxPbzZ1YnhYd0U0SlU5RUUyM1dmZkNIZUpSb0NJYXNRQXZEX0J3RQ..*_gcl_dc*R0NMLjE3OTU5MDQxNjcuQ2p3S0NBandvdHpXQmhCRkVpd0ExSmhQb1BGaWZxZ1FZVk1acjRxdVgyNlRHbDNEZkJ4RkxPbzZ1YnhYd0U0SlU5RUUyM1dmZkNIZUpSb0NJYXNRQXZEX0J3RQ..*_gcl_au*OTkxNzg4ODEzLjE3OTMzNDcyMjc.*_ga*MjE0MTc1MTQwMDA3MzA5OC4xNzkyNTUwOTMwNTUw*_ga_VED1YSGNC7*czE3OTU5MTY2NTEkbzIwJGcxJHQxNzk1OTE2OTEzJGo2MCRsMCRoMA..&gatewayAdapt=glo2usa
+
+*Total Tax calculated is based off the fact that items that share the same source are put into a cart and then the shipping tax used for those items is combined to minimize cost
+*Choose Global Standard Direct Line when prompted with shipping
+*I will buy the microcontroller
+* **Total Tax & Shipping for the whole order:** $18.62
+
+****Total For the whole order:**** $33
 
