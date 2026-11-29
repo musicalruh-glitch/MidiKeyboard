@@ -1,7 +1,7 @@
 ### **MIDI Keyboard**
 
-This is my MIDI Keyboard, as per the guide from Halflife! I gave myself a challenge, for each Hack Club hardware design I make, I'll try to incorporate the Undertale hearts somehow on my PCB's! (Maybe only for Halflife actually..)
-I ran into huge problems routing for this project, but I really learned a lot more than I thought I would from it. Hopefully things work out.
+This is my MIDI Keyboard, as per the guide from Halflife! I gave myself a challenge, for each Hack Club hardware design I make, I'll try to incorporate the Undertale hearts somehow on my projects! (Maybe only for Halflife actually..)
+I ran into huge problems routing for this project, but I really learned a lot more than I thought I would from it. Hopefully things work out. Basically what it is is a piano! With some different features utilizing the different parts for this design. I tried to make the touch pads look like a piano but I couldn't get it perfect so I just gave up and went with a really simple layout of 7 rectangular touchpads. But hey, they have undertale soul silkscreens above them!
 
 
 Some pictures of my work:
@@ -14,16 +14,23 @@ Some pictures of my work:
 
 1. Waveshare ESP32-S3 Zero (Microcontroller)
    - This is just the microcontroller of the board, it processes the inputs and runs custom code.
+   - Calculates active notes, updates the LED color states, and streams MIDI data over USB-C straight to my computer!
 2. Kalih Choc Low-Profile Switches x3
    - These are the tactile mechanical keys for the MIDI!!
+   - Toggle buttons for the 3 different types of instrument sounds. The three sounds are chiptune, clavinet, and harpsichord. Pressing one toggles its active state and updates the current instrument mode which lights up the LEDs based on whichever one is active
+   - Pressing it again turns it off
 3. SK6812MINI-E Addressable RGB LEDs x3
-   - These are small smart lights, I'm going to solder these to the back of the PCB and they'll shine up through my board's custom cutout holes to provide glowing, customizable underglow backlighting.
+   - These are small smart lights, I'm going to solder these to the back of the PCB and they'll shine up through my board's custom cutout holes to provide glowing under the keys!
+   - They illuminate in specific colors, red for chiptune, yellow for clavinet, and green for harpsichord whenever the instrument they're each assigned to is toggled on
 4. EC11 Rotary Encoder
-   - This is a dial knob that can also be pushed down like a button, awesome for adjusting volume + changing parameters or just scrolling through menus!! :D
+   - This is a dial knob that can also be pushed down like a button
+   - it decreases of increases the transposeOffset value shifting the notes up or down by sharps and flats
 5. Bourns Slide Potentiometer
-   - This is a sliding fader knob, it connects to an analog pin to continuously measure its exact physical position making it perfect for smooth volume fades, modulation, or filter sweeps.
+   - This is a sliding fader knob, it connects to an analog pin to continuously measure its exact physical position making it perfect for smooth volume fades, which is exactly what it does! ..ish
+   - It reads analog voltage value via the ESP32 - S3's ADC pin and maps the physical slider position into different musical scale modes
 6. Custom 7-Pad Capacitive Touch Keys
    - This is my custom Undertale soul-heart touch interface. These copper touch pads register the electrical capacitance of my fingertips when I touch them, giving me extra touch-sensitive keys.
+   - They are the musical keys, one scale on the piano (A-G), starting at C!
 
 ### **MIDI Keyboard Project Bill of Materials (BOM)**
 
